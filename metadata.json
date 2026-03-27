@@ -1,0 +1,5 @@
+{
+  "name": "Aura: Human-Like AI Health Concierge",
+  "description": "An advanced AI voice agent that understands emotion, intent, and context to provide personalized healthcare guidance and task management.",
+  "requestFramePermissions": ["microphone"]
+}
